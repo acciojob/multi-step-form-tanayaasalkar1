@@ -34,18 +34,14 @@ function App() {
 }
   return (
     <div>
-        {currentStep === 1 ? (
-          <Step currentStep={currentStep} handleNext={handleNext}
-          formData={formData}
-  handleChange={handleChange}/>
-        ) : currentStep === 2 ? (
-          <Step currentStep={currentStep} handleNext={handleNext}
-  handlePrevious={handlePrevious} formData={formData}
-  handleChange={handleChange}/>
-        ) : (
-          <Step currentStep={currentStep}  handlePrevious={handlePrevious}  handleSubmit={handleSubmit} formData={formData}
-  handleChange={handleChange}/>
-        )}
+         <Step
+      currentStep={currentStep}
+      handleNext={handleNext}
+      handlePrevious={handlePrevious}
+      handleSubmit={handleSubmit}
+      formData={formData}
+      handleChange={handleChange}
+    />
     </div>
   );
 }
