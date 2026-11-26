@@ -9,12 +9,11 @@ function Step({
   formData,
   handleChange
 }) {
-
   return (
     <form onSubmit={handleSubmit}>
 
       {currentStep === 1 && (
-        <>
+        <div>
           <input
             id="first_name"
             placeholder="First Name"
@@ -32,11 +31,11 @@ function Step({
           <button type="button" onClick={handleNext}>
             Next
           </button>
-        </>
+        </div>
       )}
 
       {currentStep === 2 && (
-        <>
+        <div>
           <input
             id="model"
             placeholder="Car Model"
@@ -58,11 +57,11 @@ function Step({
           <button type="button" onClick={handleNext}>
             Next
           </button>
-        </>
+        </div>
       )}
 
       {currentStep === 3 && (
-        <>
+        <div>
           <input
             id="card_info"
             placeholder="Card Information"
@@ -84,7 +83,7 @@ function Step({
           <button type="submit">
             Submit
           </button>
-        </>
+        </div>
       )}
 
     </form>
